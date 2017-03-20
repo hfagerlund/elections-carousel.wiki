@@ -1,5 +1,3 @@
-# Style Guide for [elections-carousel](https://github.com/hfagerlund/elections-carousel/)
-
 ## Table of Contents
 * Naming conventions:
   * Functions, Methods
