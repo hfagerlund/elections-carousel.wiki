@@ -15,7 +15,7 @@ Private method names prefixed with '_' (underscore).
 
 **Example - Private method**:
 ```javascript
-function _renderTemplate(data) {
+function _doSomething(foo) {
     //...
 }
 ```
@@ -29,14 +29,14 @@ Camel case starting with lowercase letter.
 ----
 
 ## Linting
-Refer to .jshintrc .
+Refer to [.eslintrc](https://github.com/hfagerlund/elections-carousel/blob/master/.eslintrc) .
 
 ----
 
 ## Spacing
-4 spaces for indentation.
+2 spaces for indentation.
 No whitespace at EOL.
 
-**TODO**: *add .editconfig*
+Refer to [.editconfig](https://github.com/hfagerlund/elections-carousel/blob/master/.editorconfig) .
 
 ----
